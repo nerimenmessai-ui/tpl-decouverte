@@ -1,2 +1,10 @@
-# tpl-decouverte
-Premier dépôt Digital
+# À propos de moi
+
+Bonjour ! Je suis **Nerimen**, étudiante en première année en *Licence en Ingénierie des Systèmes Informatiques* à l'ISSAT Mateur.
+
+## Ce que j'aime
+- Programmation (C, Python, Web)
+- Cybersécurité et Intelligence Artificielle
+- Travail collaboratif avec Git
+
+Mon profil GitHub : [nerimenmessai-ui](https://github.com/nerimenmessai-ui)
