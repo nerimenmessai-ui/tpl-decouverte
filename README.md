@@ -8,3 +8,8 @@ Bonjour ! Je suis **Nerimen**, étudiante en première année en *Licence en Ing
 - Travail collaboratif avec Git
 
 Mon profil GitHub : [nerimenmessai-ui](https://github.com/nerimenmessai-ui)
+
+## Mes objectifs ce semestre
+- Maîtriser les bases de Git et GitHub
+- Réussir mes projets informatiques en équipe
+- Améliorer mon niveau en programmation
